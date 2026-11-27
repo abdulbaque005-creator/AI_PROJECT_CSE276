@@ -2,6 +2,7 @@
 
 > **AI Project (CSE276)**  
 > **Repository:** [abdulbaque005-creator/AI_PROJECT_CSE276](https://github.com/abdulbaque005-creator/AI_PROJECT_CSE276)
+> **Live Demo:** https://documind-ai-smoky.vercel.app/
 
 [![Next.js](https://img.shields.io/badge/Next.js-16.4.3-black?logo=next.js)](https://nextjs.org/)
 [![React](https://img.shields.io/badge/React-19.3.0-blue?logo=react)](https://react.dev/)
